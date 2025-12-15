@@ -1,0 +1,26 @@
+:root {
+    --bg: #d7edfe;
+    --primary: #155db0;
+    --accent: #20a0ff;
+    --card-bg: #ffffff;
+    --muted: #65748b;
+    --radius: 16px;
+    --shadow: 0 8px 20px rgba(13, 39, 77, 0.12);
+    --shadow-strong: 0 18px 40px rgba(13, 39, 77, 0.18);
+    --gap: 20px;
+    --transition: 300ms;
+}
+
+* {
+    box-sizing: border-box
+}
+
+body {
+    margin: 0;
+    font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    background: var(--bg);
+    color: #072032;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+

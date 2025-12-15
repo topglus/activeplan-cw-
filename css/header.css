@@ -1,0 +1,61 @@
+.header-container {
+    max-width: 1200px;
+    margin: 0 auto 10px auto;
+    padding: 16px 24px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: var(--bg);
+    border-bottom: 2px solid #e0eaff;
+    border-radius: var(--radius);
+    box-shadow: 0 4px 12px rgba(13,39,77,0.08);
+}
+
+.site-identity .logo {
+    font-size: 28px;
+    font-weight: 800;
+    color: var(--primary);
+    text-decoration: none;
+    transition: color var(--transition) ease;
+}
+
+.site-identity .logo:hover {
+    color: var(--accent);
+}
+
+.user-section {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.user-section p {
+    margin: 0;
+    font-weight: 500;
+    color: #072032;
+}
+
+.btn-header {
+    padding: 8px 18px;
+    border-radius: 12px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: all var(--transition) ease;
+    border: none;
+    cursor: pointer;
+    display: inline-block;
+    text-align: center;
+    background: linear-gradient(135deg, var(--primary), var(--accent));
+    color: #fff;
+}
+
+.btn-header:hover {
+    background: linear-gradient(135deg, var(--accent), #42c2ff);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 12px rgba(13,39,77,0.2);
+}
+
+.btn-header:active {
+    transform: translateY(0);
+    box-shadow: none;
+}

@@ -1,0 +1,323 @@
+@import url("base.css");
+
+.container {
+    max-width: 1200px;
+    margin: 32px auto;
+    padding: 0 20px;
+}
+
+.cards-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--gap);
+    justify-content: center;
+    align-items: flex-start;
+    margin-bottom: 40px;
+}
+
+.card-category {
+    position: relative;
+    display: block;
+    width: 100%;
+    height: 150px;
+    border-radius: var(--radius);
+    background: var(--card-bg);
+    box-shadow: var(--shadow);
+    overflow: hidden;
+    text-decoration: none;
+    color: inherit;
+    transition: transform var(--transition) ease, box-shadow var(--transition) ease;
+    will-change: transform;
+    border: 1px solid rgba(7, 32, 50, 0.04);
+}
+
+.card-category:hover {
+    transform: translateY(-8px);
+    box-shadow: var(--shadow-strong);
+}
+
+.card-accent {
+    position: absolute;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    width: 8px;
+    background: linear-gradient(180deg, var(--primary), var(--accent));
+    border-top-left-radius: var(--radius);
+    border-bottom-left-radius: var(--radius);
+}
+
+.card-body {
+    position: relative;
+    z-index: 2;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 18px 22px 18px 36px;
+}
+
+.card-icon {
+    width: 44px;
+    height: 44px;
+    border-radius: 10px;
+    background: rgba(17, 88, 170, 0.08);
+    color: var(--primary);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+    margin-bottom: 10px;
+    flex-shrink: 0;
+}
+
+.card-title {
+    font-size: 20px;
+    font-weight: 700;
+    color: #072032;
+    line-height: 1.05;
+    margin-bottom: 8px;
+}
+
+.card-meta {
+    font-size: 13px;
+    color: var(--muted);
+    background: rgba(9, 44, 92, 0.03);
+    padding: 6px 10px;
+    border-radius: 999px;
+    display: inline-block;
+}
+
+.centered {
+    text-align: center;
+    margin-bottom: 40px;
+    font-size: 28px;
+}
+
+.card-category-wrapper {
+    width: 260px;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.error-message {
+    background: #ffebee;
+    color: #c62828;
+    padding: 12px 16px;
+    border-radius: 6px;
+    margin-bottom: 20px;
+    border-left: 4px solid #d32f2f;
+    font-size: 14px;
+}
+
+.category-admin-controls {
+    margin-top: 8px;
+    display: flex;
+    gap: 6px;
+    justify-content: center;
+    width: 100%;
+    opacity: 0;
+    transition: opacity var(--transition) ease;
+}
+
+.card-category-wrapper:hover .category-admin-controls {
+    opacity: 1;
+}
+
+.btn-control {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 6px 12px;
+    border-radius: 6px;
+    background: var(--card-bg);
+    border: 1px solid rgba(7, 32, 50, 0.1);
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all var(--transition) ease;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    white-space: nowrap;
+}
+
+.btn-control:hover {
+    transform: scale(1.05);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+}
+
+.btn-edit {
+    color: #1158aa;
+}
+
+.btn-edit:hover {
+    background: rgba(17, 88, 170, 0.1);
+}
+
+.btn-delete {
+    color: #d32f2f;
+}
+
+.btn-delete:hover {
+    background: rgba(211, 47, 47, 0.1);
+}
+
+.card-add-category {
+    border: 2px dashed rgba(17, 88, 170, 0.3);
+    background: rgb(215 237 254);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all var(--transition) ease;
+}
+
+.card-add-category:hover {
+    border-color: rgba(17, 88, 170, 0.6);
+    background: rgba(17, 88, 170, 0.05);
+    transform: translateY(-8px);
+}
+
+.card-add-form {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 18px 22px;
+    gap: 8px;
+}
+
+.card-add-icon {
+    background: transparent;
+    font-size: 32px;
+    margin-bottom: 6px;
+}
+
+.add-category-input {
+    width: 90%;
+    padding: 4px 6px;
+    border: none;
+    border-bottom: 1px solid rgba(7, 32, 50, 0.3);
+    background: transparent;
+    font-size: 20px;
+    font-family: inherit;
+    text-align: center;
+    transition: border-color var(--transition) ease;
+}
+
+.add-category-input:focus {
+    outline: none;
+    border-bottom-color: var(--primary);
+}
+
+.add-category-input::placeholder {
+    color: rgba(7, 32, 50, 0.4);
+}
+
+.btn-add-category {
+    padding: 4px 10px;
+    background: transparent;
+    color: var(--primary);
+    border: 1px solid var(--primary);
+    border-radius: 4px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all var(--transition) ease;
+}
+
+.btn-add-category:hover {
+    background: var(--primary);
+    color: white;
+}
+
+.card-edit-mode {
+    border: 2px solid var(--primary);
+    background: rgba(17, 88, 170, 0.05);
+}
+
+.card-edit-form {
+    width: 100%;
+}
+
+.edit-category-input {
+    width: 100%;
+    margin: 8px 0;
+    padding: 8px 12px;
+    border: 1px solid rgba(7, 32, 50, 0.2);
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: 700;
+    font-family: inherit;
+}
+
+.edit-category-input:focus {
+    outline: none;
+    border-color: var(--primary);
+    box-shadow: 0 0 0 2px rgba(17, 88, 170, 0.1);
+}
+
+.edit-buttons {
+    display: flex;
+    gap: 8px;
+    margin-top: 8px;
+    width: 100%;
+}
+
+.btn-save,
+.btn-cancel {
+    flex: 1;
+    padding: 6px 12px;
+    border: none;
+    border-radius: 6px;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all var(--transition) ease;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.btn-save {
+    background: #4caf50;
+    color: white;
+}
+
+.btn-save:hover {
+    background: #45a049;
+}
+
+.btn-cancel {
+    background: rgba(7, 32, 50, 0.1);
+    color: #072032;
+}
+
+.btn-cancel:hover {
+    background: rgba(7, 32, 50, 0.2);
+}
+
+@media (max-width: 560px) {
+    .card-category {
+        width: 100%;
+    }
+
+    .card-body {
+        padding-left: 22px;
+    }
+
+    .category-admin-controls {
+        opacity: 1;
+        margin-top: 12px;
+    }
+
+    .btn-control {
+        padding: 8px 14px;
+        font-size: 11px;
+    }
+}
